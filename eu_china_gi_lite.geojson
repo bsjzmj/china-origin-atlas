@@ -1,0 +1,1106 @@
+{
+  "type": "FeatureCollection",
+  "name": "china_origin_atlas_eu_china_gi_lite",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "GI-CN-001",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.1746,
+          41.7259
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-001",
+        "eu_legal_schedule": "Annex III #20",
+        "eu_official_transcription": "Ku'erle Xiang Li",
+        "chinese_name": "库尔勒香梨",
+        "english_common_name": "Korla Fragrant Pear",
+        "product_category": "Fresh Fruit (Pome)",
+        "province": "Xinjiang",
+        "global_terroir_hook": "Glacier-fed Tarim desert pear eaten crisp straight off the tree, unlike buttery European Williams (Bartlett) pears",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/korla-fragrant-pear/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-002",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6805,
+          30.638
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-002",
+        "eu_legal_schedule": "Annex III #1",
+        "eu_official_transcription": "Anji Bai Cha",
+        "chinese_name": "安吉白茶",
+        "english_common_name": "Anji Bai Cha (White-Leaf Green Tea)",
+        "product_category": "Tea (Pan-Fired Green Tea)",
+        "province": "Zhejiang",
+        "global_terroir_hook": "Pan-fired albino green tea—misnamed 'white tea'—rivaling shade-grown Japanese Gyokuro in brothy L-theanine umami",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/anji-bai-cha-green-tea/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-003",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.3115,
+          35.0667
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-003",
+        "eu_legal_schedule": "EU Reg 1098/2011 (10+10 Pioneer PGI)",
+        "eu_official_transcription": "Jinxiang Da Suan",
+        "chinese_name": "金乡大蒜",
+        "english_common_name": "Jinxiang Garlic",
+        "product_category": "Fresh Bulb Vegetable (Allium)",
+        "province": "Shandong",
+        "global_terroir_hook": "Yellow River alluvial garlic hub outscaling California's Gilroy as the backbone of global seaborne garlic trade",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/jinxiang-garlic/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-004",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.935,
+          25.8318
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-004",
+        "eu_legal_schedule": "Annex III #4",
+        "eu_official_transcription": "Gannan Qi Cheng",
+        "chinese_name": "赣南脐橙",
+        "english_common_name": "Gannan Navel Orange",
+        "product_category": "Fresh Citrus Fruit",
+        "province": "Jiangxi",
+        "global_terroir_hook": "American 'Newhall' navel orange thriving in Jiangxi red-clay hills as the world's largest contiguous navel-orange belt",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/gannan-navel-orange/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-005",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.8313,
+          37.3357
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-005",
+        "eu_legal_schedule": "Annex III #9",
+        "eu_official_transcription": "Yantai Ping Guo",
+        "chinese_name": "烟台苹果",
+        "english_common_name": "Yantai Apple",
+        "product_category": "Fresh Fruit (Pome)",
+        "province": "Shandong",
+        "global_terroir_hook": "1871 American missionary orchard stock fused with Fuji genetics on Shandong's sea-cooled peninsula, rivaling Honeycrisp snap",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/yantai-apple/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-006",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.1676,
+          44.9318
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-006",
+        "eu_legal_schedule": "Annex III #48",
+        "eu_official_transcription": "Wuchang Da Mi",
+        "chinese_name": "五常大米",
+        "english_common_name": "Wuchang Fragrant Japonica Rice",
+        "product_category": "Cereal Grain (Milled Short-Grain Rice)",
+        "province": "Heilongjiang",
+        "global_terroir_hook": "Rare cold-temperate black-soil japonica uniting Japanese Niigata Uonuma sushi bite with natural pandan-popcorn aroma",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/wuchang-fragrant-rice/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-007",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8872,
+          30.8105
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-007",
+        "eu_legal_schedule": "Annex III #6",
+        "eu_official_transcription": "Pixian Dou Ban",
+        "chinese_name": "郫县豆瓣",
+        "english_common_name": "Pixian Doubanjiang (Chili Bean Paste)",
+        "product_category": "Fermented Culinary Paste & Condiment",
+        "province": "Sichuan",
+        "global_terroir_hook": "Sun-aged clay-crock chili and koji-fava paste acting like Sichuan's savory answer to aged Parmigiano-Reggiano",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/pixian-douban-chili-paste/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-008",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7335,
+          35.5204
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-008",
+        "eu_legal_schedule": "Annex III #27",
+        "eu_official_transcription": "Jingning Ping Guo",
+        "chinese_name": "静宁苹果",
+        "english_common_name": "Jingning High-Altitude Loess Apple",
+        "product_category": "Fresh Fruit (Pome)",
+        "province": "Gansu",
+        "global_terroir_hook": "High-altitude Loess Plateau Fuji apples with UV-concentrated sweetness akin to Italy's Alpine South Tyrol",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/jingning-loess-apple/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-009",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.4648,
+          31.0185
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-009",
+        "eu_legal_schedule": "Annex V #142",
+        "eu_official_transcription": "Feng Jie Qi Cheng",
+        "chinese_name": "奉节脐橙",
+        "english_common_name": "Fengjie Three Gorges Navel Orange",
+        "product_category": "Fresh Citrus Fruit",
+        "province": "Chongqing",
+        "global_terroir_hook": "Frost-free Yangtze Three Gorges thermal microclimate yielding fresh tree-ripened winter-to-spring navel oranges",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/fengjie-navel-orange/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-010",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.9412,
+          31.7324
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-010",
+        "eu_legal_schedule": "Annex III #32",
+        "eu_official_transcription": "Cangxi Hong Xin Mi Hou Tao",
+        "chinese_name": "苍溪红心猕猴桃",
+        "english_common_name": "Cangxi Red-Fleshed Kiwifruit",
+        "product_category": "Fresh Berry / Vine Fruit",
+        "province": "Sichuan",
+        "global_terroir_hook": "Wild mountain birthplace of smooth-skinned crimson-core kiwifruit, far sweeter than tart green Hayward kiwi",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/cangxi-red-kiwifruit/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-011",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.1862,
+          25.056
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-011",
+        "eu_legal_schedule": "Annex III #2",
+        "eu_official_transcription": "Anxi Tie Guan Yin",
+        "chinese_name": "安溪铁观音",
+        "english_common_name": "Anxi Tieguanyin Oolong Tea",
+        "product_category": "Tea (Semi-Oxidized Rolled Oolong)",
+        "province": "Fujian",
+        "global_terroir_hook": "18th-century Fujian cradle of ball-rolled oolong tea and ancestral forerunner to Taiwan high-mountain oolongs",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/anxi-tieguanyin-oolong/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-012",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.895,
+          24.918
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-012",
+        "eu_legal_schedule": "Annex III #3",
+        "eu_official_transcription": "Baoshan Xiao Li Ka Fei",
+        "chinese_name": "保山小粒咖啡",
+        "english_common_name": "Baoshan High-Altitude Arabica Coffee",
+        "product_category": "Green Coffee Bean (Arabica)",
+        "province": "Yunnan",
+        "global_terroir_hook": "Rain-shadow Himalayan-foothill Arabica sharing mountain-mist growing conditions and plum-citrus brightness with Jamaican Blue Mountain",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/baoshan-arabica-coffee/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-013",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.9723,
+          22.7778
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-013",
+        "eu_legal_schedule": "Annex III #7",
+        "eu_official_transcription": "Pu'er Cha",
+        "chinese_name": "普洱茶",
+        "english_common_name": "Pu-erh Tea (Pu'er)",
+        "product_category": "Tea (Sun-Dried Raw & Microbial-Ripened Dark Tea)",
+        "province": "Yunnan",
+        "global_terroir_hook": "Compressed Yunnan cloud-forest Assamica tea cakes that cellar and evolve over decades like vintage Bordeaux",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/puer-tea/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-014",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.3589,
+          37.6073
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-014",
+        "eu_legal_schedule": "Annex III #8",
+        "eu_official_transcription": "Shanxi Lao Chen Cu",
+        "chinese_name": "山西老陈醋",
+        "english_common_name": "Shanxi Mature Vinegar (Aged Sorghum Vinegar)",
+        "product_category": "Fermented Grain Vinegar & Condiment",
+        "province": "Shanxi",
+        "global_terroir_hook": "Sun-evaporated and winter-ice-skimmed sorghum vinegar rivaling aged Aceto Balsamico Tradizionale di Modena",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/shanxi-aged-sorghum-vinegar/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-015",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.3361,
+          30.0978
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-015",
+        "eu_legal_schedule": "Annex III #22",
+        "eu_official_transcription": "Anyue Ning Meng",
+        "chinese_name": "安岳柠檬",
+        "english_common_name": "Anyue Eureka Lemon",
+        "product_category": "Fresh Citrus Fruit",
+        "province": "Sichuan",
+        "global_terroir_hook": "1920s California 'Eureka' lemon transplant adapted to Sichuan purple-shale hills, now dominating China's lemon supply",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/anyue-eureka-lemon/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-016",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.685,
+          27.752
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-016",
+        "eu_legal_schedule": "Annex III #23",
+        "eu_official_transcription": "Zhengshan Xiao Zhong",
+        "chinese_name": "正山小种",
+        "english_common_name": "Lapsang Souchong (Tongmuguan Black Tea)",
+        "product_category": "Tea (Pine-Smoked Souchong Black Tea)",
+        "province": "Fujian",
+        "global_terroir_hook": "17th-century pine-smoked Wuyi mountain tea that ignited Europe's black-tea trade, resonant with Islay peat smoke",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/lapsang-souchong-black-tea/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-017",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.0626,
+          27.6192
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-017",
+        "eu_legal_schedule": "Annex III #33",
+        "eu_official_transcription": "Qingyuan Xiang Gu",
+        "chinese_name": "庆元香菇",
+        "english_common_name": "Qingyuan Shiitake Mushroom",
+        "product_category": "Edible Forest Fungi (Dried & Fresh Shiitake)",
+        "province": "Zhejiang",
+        "global_terroir_hook": "UN-recognized 12th-century forest birthplace of cultivated shiitake mushrooms, predating the Japanese loanword in English",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/qingyuan-shiitake-mushroom/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-018",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.1895,
+          42.9513
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-018",
+        "eu_legal_schedule": "Annex III #40",
+        "eu_official_transcription": "Turpan Pu Tao Gan",
+        "chinese_name": "吐鲁番葡萄干",
+        "english_common_name": "Turpan Shade-Dried Emerald Raisin",
+        "product_category": "Dried Fruit (Vine-Ripened Raisin)",
+        "province": "Xinjiang",
+        "global_terroir_hook": "Sub-sea-level desert Sultana grapes wind-dried inside mud-brick drying houses to stay emerald green, unlike dark California raisins",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/turpan-emerald-raisin/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-019",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.2166,
+          27.3244
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-019",
+        "eu_legal_schedule": "Annex III #49",
+        "eu_official_transcription": "Fuding Bai Cha",
+        "chinese_name": "福鼎白茶",
+        "english_common_name": "Fuding Sun-Withered White Tea",
+        "product_category": "Tea (Minimally Oxidized White Tea)",
+        "province": "Fujian",
+        "global_terroir_hook": "True sun-withered coastal white tea—the polar opposite of pan-fired Anji Bai Cha—and the global Silver Needle benchmark",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/fuding-white-tea/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-020",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.0707,
+          41.1199
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-020",
+        "eu_legal_schedule": "Annex III #67",
+        "eu_official_transcription": "Panjin Da Mi",
+        "chinese_name": "盘锦大米",
+        "english_common_name": "Panjin Coastal Wetland Japonica Rice",
+        "product_category": "Cereal Grain (Milled Short-Grain Rice)",
+        "province": "Liaoning",
+        "global_terroir_hook": "Alkaline estuary wetland sushi rice co-farmed with live river crabs across coastal marshes akin to Piedmont's risotto plain",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/panjin-wetland-rice/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-021",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.028,
+          38.268
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-021",
+        "eu_legal_schedule": "Annex III #53",
+        "eu_official_transcription": "Helanshan Dong Lu Pu Tao Jiu",
+        "chinese_name": "贺兰山东麓葡萄酒",
+        "english_common_name": "Helan Mountain East Foothills Wine",
+        "product_category": "Wine (Estate Fine Wine)",
+        "province": "Ningxia",
+        "global_terroir_hook": "High-desert Gobi gravel wine belt requiring winter vine-burial, turning obscure French 'Marselan' into a Mendoza-class rival",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/helan-mountain-east-wine/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-022",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.7588,
+          37.8106
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-022",
+        "eu_legal_schedule": "Annex III #55",
+        "eu_official_transcription": "Yantai Pu Tao Jiu",
+        "chinese_name": "烟台葡萄酒",
+        "english_common_name": "Yantai Wine",
+        "product_category": "Wine (Maritime Fine & Estate Wine)",
+        "province": "Shandong",
+        "global_terroir_hook": "1892 coastal birthplace of Chinese fine wine where Left-Bank Bordeaux-style Cabernet vines overwinter without burial",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/yantai-coastal-wine/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-023",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.956,
+          27.674
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-023",
+        "eu_legal_schedule": "Annex III #38",
+        "eu_official_transcription": "Wuyishan Da Hong Pao",
+        "chinese_name": "武夷山大红袍",
+        "english_common_name": "Da Hong Pao (Wuyi Rock Tea)",
+        "product_category": "Tea (Charcoal-Roasted Cliff Oolong)",
+        "province": "Fujian",
+        "global_terroir_hook": "Charcoal-roasted Wuyi sandstone canyon oolong prized for Burgundy-like single-cliff minerality and dark-cocoa depth",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/wuyi-da-hong-pao-oolong/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-024",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.666,
+          23.9215
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-024",
+        "eu_legal_schedule": "Annex III #35",
+        "eu_official_transcription": "Fenghuang Dan Cong",
+        "chinese_name": "凤凰单丛",
+        "english_common_name": "Phoenix Dancong Oolong (Fenghuang Dancong)",
+        "product_category": "Tea (High-Aroma Strip Oolong)",
+        "province": "Guangdong",
+        "global_terroir_hook": "Single-bush mountain oolong naturally expressing lychee, gardenia, and Darjeeling-like muscatel notes with zero added flowers",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/fenghuang-dancong-oolong/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-025",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.3062,
+          26.0745
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-025",
+        "eu_legal_schedule": "Annex III #14",
+        "eu_official_transcription": "Fuzhou Mo Li Hua Cha",
+        "chinese_name": "福州茉莉花茶",
+        "english_common_name": "Fuzhou Live-Blossom Jasmine Green Tea",
+        "product_category": "Tea (Blossom-Scented Green Tea)",
+        "province": "Fujian",
+        "global_terroir_hook": "Spring green tea scented overnight across multiple passes with live jasmine blossoms—Fuzhou's answer to Grasse perfumery",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/fuzhou-jasmine-tea/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.618,
+          23.902
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-026",
+        "eu_legal_schedule": "Annex III #90",
+        "eu_official_transcription": "Baise Mang Guo",
+        "chinese_name": "百色芒果",
+        "english_common_name": "Baise Youjiang-Valley Mango",
+        "product_category": "Fresh Tropical & Subtropical Fruit",
+        "province": "Guangxi",
+        "global_terroir_hook": "Karst valley 'Guiqi' mango staying emerald-green when peak-ripe inside, delivering fiberless custard unlike stringy Tommy Atkins",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/baise-mango/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-027",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5256,
+          27.2183
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-027",
+        "eu_legal_schedule": "Annex III #16",
+        "eu_official_transcription": "Nanfeng Mi Ju",
+        "chinese_name": "南丰蜜桔",
+        "english_common_name": "Nanfeng Seedless Baby Mandarin",
+        "product_category": "Fresh Citrus Fruit (Mandarin)",
+        "province": "Jiangxi",
+        "global_terroir_hook": "Tang-Dynasty imperial baby mandarin from the ancestral citrus pool behind Japanese Satsuma and Spanish Clementines",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/nanfeng-baby-mandarin/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-028",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8485,
+          30.0754
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-028",
+        "eu_legal_schedule": "Annex III #92",
+        "eu_official_transcription": "Sichuan Pao Cai",
+        "chinese_name": "四川泡菜",
+        "english_common_name": "Sichuan Paocai (Lacto-Fermented Pickles)",
+        "product_category": "Fermented Vegetable & Culinary Pickle",
+        "province": "Sichuan",
+        "global_terroir_hook": "Crisp vegetables lacto-fermented in water-sealed jars, codifying clear-brine Pao cai under an international ISO standard distinct from kimchi",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/sichuan-paocai-pickles/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-029",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.2189,
+          36.4785
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-029",
+        "eu_legal_schedule": "Annex III #28",
+        "eu_official_transcription": "Anqiu Da Jiang",
+        "chinese_name": "安丘大姜",
+        "english_common_name": "Anqiu Export-Grade Plump Ginger",
+        "product_category": "Fresh Spice Rhizome (Ginger)",
+        "province": "Shandong",
+        "global_terroir_hook": "Plump, low-fiber loam-grown ginger rhizomes cellared in deep wells to anchor global fresh and sushi-ginger exports",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/anqiu-export-ginger/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-030",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.89,
+          44.6019
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-030",
+        "eu_legal_schedule": "Annex III #100",
+        "eu_official_transcription": "Jinghe Gou Qi",
+        "chinese_name": "精河枸杞",
+        "english_common_name": "Jinghe Glacier-Fed Goji Berry",
+        "product_category": "Dried & Fresh Superfruit Berry (Lycium)",
+        "province": "Xinjiang",
+        "global_terroir_hook": "Glacier-fed 44°N Tianshan oasis producing plump, fig-sweet heirloom goji berries for global superfood bowls",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/jinghe-goji-berry/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-031",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5833,
+          30.0
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-031",
+        "eu_legal_schedule": "Annex III #52",
+        "eu_official_transcription": "Shaoxing Jiu",
+        "chinese_name": "绍兴酒",
+        "english_common_name": "Shaoxing Rice Wine (Huangjiu)",
+        "product_category": "Fermented Grain Wine (Huangjiu Rice Wine)",
+        "province": "Zhejiang",
+        "global_terroir_hook": "Clay-jar-aged glutinous rice wine developing nutty caramel and savory depth strikingly akin to Spanish Amontillado Sherry",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/shaoxing-rice-wine/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-032",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.361,
+          41.267
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-032",
+        "eu_legal_schedule": "Annex III #54",
+        "eu_official_transcription": "Huanren Bing Jiu",
+        "chinese_name": "桓仁冰酒",
+        "english_common_name": "Huanren Frozen-Vine Vidal Icewine",
+        "product_category": "Wine (Natural Frozen-Harvest Icewine)",
+        "province": "Liaoning",
+        "global_terroir_hook": "Lake-moderated 'Vidal Blanc' icewine belt freezing naturally on the vine to rival Canada's Niagara Peninsula",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/huanren-vidal-icewine/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-033",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.12,
+          31.48
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-033",
+        "eu_legal_schedule": "Annex III #25",
+        "eu_official_transcription": "Lu'an Guapian",
+        "chinese_name": "六安瓜片",
+        "english_common_name": "Lu'an Guapian (Melon Seed) Green Tea",
+        "product_category": "Tea (Budless & Stemless Charcoal-Baked Green Tea)",
+        "province": "Anhui",
+        "global_terroir_hook": "World's only classic green tea crafted strictly from budless, stemless mature leaves roasted in baskets over open charcoal",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/luan-guapian-green-tea/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-034",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.213,
+          28.378
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-034",
+        "eu_legal_schedule": "Annex III #41",
+        "eu_official_transcription": "Anhua Hei Cha",
+        "chinese_name": "安化黑茶",
+        "english_common_name": "Anhua Dark Tea (Fu Brick Tea)",
+        "product_category": "Tea (Probiotic Fungal-Ripened Brick & Log Dark Tea)",
+        "province": "Hunan",
+        "global_terroir_hook": "Compressed Silk Road dark-tea bricks blooming inside with golden probiotic fungi akin to Roquefort's noble mold",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/anhua-golden-flower-dark-tea/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-035",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.41,
+          24.185
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-035",
+        "eu_legal_schedule": "Annex III #60",
+        "eu_official_transcription": "Yingde Hong Cha",
+        "chinese_name": "英德红茶",
+        "english_common_name": "Yingde Large-Leaf Black Tea",
+        "product_category": "Tea (Subtropical Assamica Whole-Leaf & Broken Black Tea)",
+        "province": "Guangdong",
+        "global_terroir_hook": "Subtropical karst 'Yinghong No. 9' black tea marrying Indian Assam malty richness with Cantonese rose-citrus aromatics",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/yingde-black-tea/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-036",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.081,
+          29.858
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-036",
+        "eu_legal_schedule": "Annex III #34",
+        "eu_official_transcription": "Changshou Sha Tian You",
+        "chinese_name": "长寿沙田柚",
+        "english_common_name": "Changshou Shatian Heirloom Pomelo",
+        "product_category": "Fresh Citrus Fruit (Heirloom Sweet Pomelo)",
+        "province": "Chongqing",
+        "global_terroir_hook": "Gourd-necked Yangtze heirloom pomelo from the sweet Asian Citrus maxima lineage that mothered Western grapefruit",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/changshou-shatian-pomelo/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-037",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.308,
+          24.884
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-037",
+        "eu_legal_schedule": "Annex III #31",
+        "eu_official_transcription": "Luoping Xiao Huang Jiang",
+        "chinese_name": "罗平小黄姜",
+        "english_common_name": "Luoping High-Oil Small Yellow Ginger",
+        "product_category": "Fresh & Dried Spice Rhizome (Aromatic Ginger)",
+        "province": "Yunnan",
+        "global_terroir_hook": "Highland karst small-knuckle yellow ginger rivaling Indian Cochin spice ginger from China's dominant dried-ginger hub",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/luoping-yellow-spice-ginger/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-038",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.899,
+          30.402
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-038",
+        "eu_legal_schedule": "Annex III #86",
+        "eu_official_transcription": "Qianjiang Long Xia",
+        "chinese_name": "潜江龙虾",
+        "english_common_name": "Qianjiang Crayfish (Crawfish)",
+        "product_category": "Freshwater Crustacean (Symbiotic Rice-Field Crayfish)",
+        "province": "Hubei",
+        "global_terroir_hook": "Louisiana's native red swamp crawfish scaled in simultaneous Yangtze rice-paddy co-culture to outproduce its Cajun homeland",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/qianjiang-rice-paddy-crayfish/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-039",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.647,
+          29.079
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-039",
+        "eu_legal_schedule": "Annex III #77",
+        "eu_official_transcription": "Jinhua Liang Tou Wu Zhu",
+        "chinese_name": "金华两头乌猪",
+        "english_common_name": "Jinhua Two-End-Black Heritage Pork",
+        "product_category": "Fresh Heritage Meat (Marbled Heirloom Pork)",
+        "province": "Zhejiang",
+        "global_terroir_hook": "China's slow-grown 'Panda Pig' heritage breed with Spanish Ibérico-class marbling behind dry-cured Jinhua ham",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/jinhua-two-end-black-pork/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-040",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.089,
+          36.302
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-040",
+        "eu_legal_schedule": "Annex III #98",
+        "eu_official_transcription": "Chaidamu Gou Qi",
+        "chinese_name": "柴达木枸杞",
+        "english_common_name": "Qaidam Tibetan-Plateau High-Altitude Goji Berry",
+        "product_category": "Dried Superfruit & Botanical Berry (Goji)",
+        "province": "Qinghai",
+        "global_terroir_hook": "The world's highest commercial goji oases on the Tibetan Plateau, leading China's certified-organic berry exports",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/qaidam-highland-goji-berry/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-041",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.377,
+          27.852
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-041",
+        "eu_legal_schedule": "Annex III #65",
+        "eu_official_transcription": "Moutai Jiu (Kweichow Moutai Jiu)/Moutai Chiew (Kweichow Moutai Chiew)",
+        "chinese_name": "茅台酒 (贵州茅台酒)",
+        "english_common_name": "Kweichow Moutai Sauce-Aroma Sorghum Spirit",
+        "product_category": "Distilled Grain Spirit (Sauce-Aroma Baijiu)",
+        "province": "Guizhou",
+        "global_terroir_hook": "Red-river canyon sorghum spirit distilled across seven annual rounds and cellared in stoneware—China's Grande Champagne Cognac",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/kweichow-moutai-spirit/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-042",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.643,
+          28.752
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-042",
+        "eu_legal_schedule": "Annex III #66",
+        "eu_official_transcription": "Wu Liang Ye",
+        "chinese_name": "五粮液",
+        "english_common_name": "Wuliangye Five-Grain Ancient-Pit Spirit",
+        "product_category": "Distilled Grain Spirit (Strong-Aroma Multi-Grain Baijiu)",
+        "province": "Sichuan",
+        "global_terroir_hook": "Five-grain Sichuan spirit fermented inside 650-year living Ming-Dynasty earth pits, China's benchmark strong-aroma distillate",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/wuliangye-five-grain-spirit/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-043",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.332,
+          31.392
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-043",
+        "eu_legal_schedule": "Annex III #5",
+        "eu_official_transcription": "Huoshan Huang Ya",
+        "chinese_name": "霍山黄芽",
+        "english_common_name": "Huoshan Huangya Yellow Tea",
+        "product_category": "Tea (Lightly Post-Yellowed Imperial Yellow Tea)",
+        "province": "Anhui",
+        "global_terroir_hook": "Rare Dabie Mountain imperial yellow tea gently sweltered to complete China's six tea classes with chestnut-sweet mellowness",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/huoshan-huangya-yellow-tea/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-044",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.751,
+          34.275
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-044",
+        "eu_legal_schedule": "Annex III #96",
+        "eu_official_transcription": "Meixian Mi Hou Tao",
+        "chinese_name": "眉县猕猴桃",
+        "english_common_name": "Meixian Northern-Qinling Emerald Kiwifruit",
+        "product_category": "Fresh Berry / Vine Fruit (Green-Fleshed Sweet Kiwifruit)",
+        "province": "Shaanxi",
+        "global_terroir_hook": "Northern Qinling snowmelt foothills cultivating emerald 'Xuxiang' kiwifruit with sweeter, lower-acid balance than standard Hayward",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/meixian-qinling-kiwifruit/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-045",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.482,
+          33.297
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-045",
+        "eu_legal_schedule": "Annex III #57",
+        "eu_official_transcription": "Xixia Xiang Gu",
+        "chinese_name": "西峡香菇",
+        "english_common_name": "Xixia Funiu-Mountain Export Shiitake",
+        "product_category": "Edible Forest Fungi (Thick-Capped Export Shiitake)",
+        "province": "Henan",
+        "global_terroir_hook": "Funiu oak-forest mountain valleys anchoring China's top export hub for thick-capped dried shiitake shipped across Eurasia",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/xixia-export-shiitake/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-046",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.846,
+          26.831
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-046",
+        "eu_legal_schedule": "Annex III #29",
+        "eu_official_transcription": "Jianning Tong Xin Bai Lian",
+        "chinese_name": "建宁通心白莲",
+        "english_common_name": "Jianning Hand-Cored Imperial White Lotus Seed",
+        "product_category": "Dried Aquatic Botanical Nut / Seed (Lotus Seed)",
+        "province": "Fujian",
+        "global_terroir_hook": "Hand-peeled and bamboo-cored Fujian mountain lotus nuts that simmer ivory-white and chestnut-creamy without bursting",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/jianning-white-lotus-seed/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-047",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.62,
+          28.765
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-047",
+        "eu_legal_schedule": "Annex III #26",
+        "eu_official_transcription": "Yibin Ya Cai",
+        "chinese_name": "宜宾芽菜",
+        "english_common_name": "Yibin Yacai (Preserved Mustard Greens)",
+        "product_category": "Fermented Culinary Vegetable & Savory Condiment",
+        "province": "Sichuan",
+        "global_terroir_hook": "Brown-sugar and spice-fermented Sichuan preserved mustard greens providing the savory-sweet umami crunch beneath classic Dan Dan noodles",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/yibin-yacai-mustard-greens/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-048",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.7969,
+          32.0603
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-048",
+        "eu_legal_schedule": "Annex III #74",
+        "eu_official_transcription": "Nanjing Yan Shui Ya",
+        "chinese_name": "南京盐水鸭",
+        "english_common_name": "Nanjing Salted Duck",
+        "product_category": "Prepared Heritage Poultry (Brined & Gently Poached Duck)",
+        "province": "Jiangsu",
+        "global_terroir_hook": "Osmanthus-season Nanjing duck cured with Sichuan-peppercorn salt and poached in aged master stock, a lean foil to French confit",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/nanjing-salted-duck/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-049",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.982,
+          39.097
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-049",
+        "eu_legal_schedule": "Annex III #69",
+        "eu_official_transcription": "Etuoke Aerbasi Shan Yang Rou",
+        "chinese_name": "鄂托克阿尔巴斯山羊肉",
+        "english_common_name": "Otog Arbas Steppe Cashmere-Goat Meat",
+        "product_category": "Fresh Pasture-Raised Meat (Herb-Grazed Steppe Goat)",
+        "province": "Inner Mongolia",
+        "global_terroir_hook": "Ordos steppe cashmere goats grazing wild desert scallions for virtually game-free, sweet meat rivaling Agneau de Pré-Salé",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/otog-arbas-steppe-goat/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GI-CN-050",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.142,
+          36.977
+        ]
+      },
+      "properties": {
+        "atlas_id": "GI-CN-050",
+        "eu_legal_schedule": "Annex III #97",
+        "eu_official_transcription": "Tianzhu Bai Mao Niu",
+        "chinese_name": "天祝白牦牛",
+        "english_common_name": "Tianzhu Snow-White Alpine Yak Meat",
+        "product_category": "Fresh High-Altitude Meat (Rare White Alpine Yak)",
+        "province": "Gansu",
+        "global_terroir_hook": "Rare snow-white alpine yak grazing Qilian glacial meadows on the Tibetan Plateau edge, prized for lean, iron-rich tenderness",
+        "atlas_profile_url": "https://chinaoriginatlas.com/origins/tianzhu-white-alpine-yak/"
+      }
+    }
+  ]
+}

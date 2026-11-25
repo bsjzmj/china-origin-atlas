@@ -1,0 +1,31 @@
+{
+  "profile": "tabular-data-package",
+  "name": "china-origin-atlas-eu-china-gi-geospatial-index",
+  "title": "China Origin Atlas — 50 EU-China Protected Geographical Indications Geospatial Dataset",
+  "version": "1.0.0",
+  "homepage": "https://chinaoriginatlas.com/origins/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "eu_china_gi_lite",
+      "path": "eu_china_gi_lite.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "eu_china_gi_lite_map",
+      "path": "eu_china_gi_lite.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8"
+    }
+  ]
+}
