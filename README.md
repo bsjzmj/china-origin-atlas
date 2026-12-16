@@ -26,7 +26,7 @@ This repository provides **verified `WGS84` county coordinates, official EU trea
 ### Full Physicochemical & Statutory Dossiers on ChinaOriginAtlas.com
 
 To keep the open GIS index lightweight and schema-stable, detailed laboratory and trade parameters are published on each origin's dedicated reference page at **[ChinaOriginAtlas.com/origins/](https://chinaoriginatlas.com/origins/)**:
-1. **Statutory `GB/T`, `ISO` & Provincial Analytical Thresholds** (`°Brix` soluble solids, L-theanine amino acids, amylose, titratable acidity, volatile essential oils, intramuscular fat);
+1. **National `GB/T`, `ISO` & Provincial Analytical Thresholds** (`°Brix` soluble solids, L-theanine amino acids, amylose, titratable acidity, volatile essential oils, intramuscular fat);
 2. **China vs. Global Agro-Climatic Terroir Counterparts** (e.g., *Helan Mountain East vs. Mendoza Andean Foothills*, *Anji Bai Cha vs. Uji Gyokuro*, *Shaoxing Rice Wine vs. Amontillado Sherry*, *Wuchang Rice vs. Niigata Uonuma*);
 3. **Two-Way Global Cultivar Lineages** (*Overseas -> China Adapted* vs. *China Cradle -> Global Table* vs. *Endemic Chinese Terroir*);
 4. **Verified Cultivated Acreage, Annual Output & 6-Digit WCO `HS` Tariff Subheadings**.
