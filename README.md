@@ -11,6 +11,8 @@ license: CC-BY-4.0
 Official open geospatial index curated by **[China Origin Atlas](https://chinaoriginatlas.com/)**, mapping **50 legally protected Chinese regional teas, wines, fruits, grains, craft spirits, fermented condiments, and heritage livestock terroirs** recognized under the **EU-China Agreement on Geographical Indications** (`EUR-Lex CELEX: 22020A1204(01)`, `OJ L 408I`) and pioneer EU PGI registrations (`Reg (EU) No 1098/2011`).
 
 - **Interactive Web Encyclopedia & Full Lab Specifications**: **[https://chinaoriginatlas.com/origins/](https://chinaoriginatlas.com/origins/)**
+- **CERN Zenodo Permanent Academic DOI**: **[`10.5281/zenodo.25292166`](https://doi.org/10.5281/zenodo.25292166)** (All versions: [`10.5281/zenodo.25292165`](https://doi.org/10.5281/zenodo.25292165))
+- **Kaggle Public Dataset Mirror**: **[kaggle.com/datasets/chinaoriginatlas/eu-china-geographical-indications-50-origins](https://www.kaggle.com/datasets/chinaoriginatlas/eu-china-geographical-indications-50-origins)**
 - **Industrial & Manufacturing County Benchmarks**: **[https://chinaoriginatlas.com/benchmarks/](https://chinaoriginatlas.com/benchmarks/)**
 - **Interactive GitHub Pin Map (`RFC 7946 GeoJSON`)**: **[`eu_china_gi_lite.geojson`](./eu_china_gi_lite.geojson)**
 - **Clean Tabular Dataset (`UTF-8 CSV`)**: **[`eu_china_gi_lite.csv`](./eu_china_gi_lite.csv)**
@@ -112,4 +114,4 @@ To keep the open GIS index lightweight and schema-stable, detailed laboratory an
 
 Released under the **[Creative Commons Attribution 4.0 International License (CC BY 4.0)](./LICENSE)**. When using this dataset in visualizations, academic papers, newsletters, or applications, please cite:
 
-> **China Origin Atlas (2026).** *EU-China Protected Geographical Indications Geospatial Dataset (50 Flagship Origins, v1.0)*. Available at: https://chinaoriginatlas.com/origins/
+> **China Origin Atlas (2026).** *EU-China Protected Geographical Indications Geospatial Dataset (50 Origins, v1.0.1)*. Zenodo. https://doi.org/10.5281/zenodo.25292166 · Web Dossiers: https://chinaoriginatlas.com/origins/

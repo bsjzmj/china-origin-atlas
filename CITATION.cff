@@ -1,8 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this geospatial dataset, please cite China Origin Atlas using the metadata below."
 title: "China Origin Atlas — EU-China Protected Geographical Indications Geospatial Dataset"
-version: "1.0.0"
-date-released: 2026-11-25
+version: "1.0.1"
+date-released: 2026-12-16
+doi: "10.5281/zenodo.25292166"
 url: "https://chinaoriginatlas.com/origins/"
 repository-code: "https://github.com/bsjzmj/china-origin-atlas"
 license: CC-BY-4.0
