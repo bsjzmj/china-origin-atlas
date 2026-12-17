@@ -2,7 +2,7 @@
   "profile": "tabular-data-package",
   "name": "china-origin-atlas-eu-china-gi-geospatial-index",
   "title": "China Origin Atlas — 50 EU-China Protected Geographical Indications Geospatial Dataset",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "homepage": "https://chinaoriginatlas.com/origins/",
   "licenses": [
     {
